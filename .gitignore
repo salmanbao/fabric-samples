@@ -30,3 +30,5 @@ balance-transfer/.DS_Store
 balance-transfer/node_modules/*
 balance-transfer/package-lock.json
 balance-transfer/fabric-client-kv-org*
+config.bat
+node_modules
