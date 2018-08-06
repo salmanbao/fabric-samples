@@ -9,3 +9,5 @@
 /config
 .DS_Store
 .project
+config.bat
+node_modules
